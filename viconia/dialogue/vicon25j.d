@@ -259,7 +259,7 @@ END
 
 
 // 3.  Melissan and trust
-IF ~Global("I#ViconiaToBTalks","GLOBAL",5)~ I#VT3
+IF ~Global("I#ViconiaFriendship","GLOBAL",2) Global("I#ViconiaToBTalks","GLOBAL",5)~ I#VT3
   SAY @100 
   = @101
   ++ @102 DO ~IncrementGlobal("I#ViconiaToBTalks","GLOBAL",1)~ + I#VT3_1
@@ -352,7 +352,7 @@ END
 
 
 // 4.  A proposition
-IF ~Global("I#ViconiaToBTalks","GLOBAL",7)~ I#VT4_0
+IF ~Global("I#ViconiaFriendship","GLOBAL",2) Global("I#ViconiaToBTalks","GLOBAL",7)~ I#VT4_0
   SAY @135 
   ++ @136 DO ~IncrementGlobal("I#ViconiaToBTalks","GLOBAL",1)~ + I#VT4_1
   ++ @137 DO ~IncrementGlobal("I#ViconiaToBTalks","GLOBAL",1)~ + I#VT4_2
@@ -468,7 +468,7 @@ END
 // Viconia scenery dialogues (2)
 // --------------------------------------
 // 1.  Saradush & the Bhaalspawn
-IF ~Global("I#ViconiaToB_Saradush","GLOBAL",1) RealGlobalTimerExpired("I#ViconiaToB_SaradushTimer","GLOBAL")~ I#VS
+IF ~Global("I#ViconiaFriendship","GLOBAL",2) Global("I#ViconiaToB_Saradush","GLOBAL",1) RealGlobalTimerExpired("I#ViconiaToB_SaradushTimer","GLOBAL")~ I#VS
   SAY @178 
   ++ @179 DO ~IncrementGlobal("I#ViconiaToB_Saradush","GLOBAL",1)~ + I#VS_1
   ++ @180 DO ~IncrementGlobal("I#ViconiaToB_Saradush","GLOBAL",1)~ + I#VS_2
@@ -532,7 +532,7 @@ END
 
 
 // 2. Bhaal's Progeny
-IF ~Global("I#ViconiaToB_Sendai","GLOBAL",1) RealGlobalTimerExpired("I#ViconiaToB_SendaiTimer","GLOBAL")~ I#VP
+IF ~Global("I#ViconiaFriendship","GLOBAL",2) Global("I#ViconiaToB_Sendai","GLOBAL",1) RealGlobalTimerExpired("I#ViconiaToB_SendaiTimer","GLOBAL")~ I#VP
   SAY @203 
   ++ @204 DO ~IncrementGlobal("I#ViconiaToB_Sendai","GLOBAL",1)~ + I#VP_1
   ++ @205 DO ~IncrementGlobal("I#ViconiaToB_Sendai","GLOBAL",1)~ + I#VP_1

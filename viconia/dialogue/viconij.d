@@ -348,7 +348,7 @@ END
 // --------------------------------------
 
 // Friendtalk 1
-IF WEIGHT #-2 ~Global("I#ViconiaFriendTalks","GLOBAL",1)~ I#VF1
+IF WEIGHT #-2 ~Global("I#ViconiaFriendship","GLOBAL",2) Global("I#ViconiaFriendTalks","GLOBAL",1)~ I#VF1
   SAY @126 
   ++ @127 DO ~IncrementGlobal("I#ViconiaFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#ViconiaFriendTimer","GLOBAL",3600)~ + I#VF1_1
   ++ @128 DO ~IncrementGlobal("I#ViconiaFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#ViconiaFriendTimer","GLOBAL",3600)~ + I#VF1_2
