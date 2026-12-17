@@ -140,7 +140,7 @@ A: ... no. :laughing:
 ## <a name="credits" id="credits"></a>Credits and Acknowledgements
 
 #### Author: K'aeloree
-#### Editors and Proofreaders: Arathlan, Choo Choo, Lorph Halys, Marco Necro, Miss Sakaki, Scipio, Solar's Harper, Tameon the Dragoon, VIIIofSwords, vilkacis
+#### Editors and Proofreaders: Arathlan, Choo Choo, Lorph Halys, Marco Necro, Miss Sakaki, Scipio, Solar's Harper, Tameon the Dragoon, VIIIofSwords, vilkacis, visionok
 #### Testers: CrazeeFFan, Old Wolf, Scipio, VIIIofSwords
 
 ## 
@@ -151,7 +151,7 @@ A: ... no. :laughing:
 - AL|EN: Wrote process which automatically provides Windows, Linux and Mac versions in the same archive file.
 - French translation: Ixyon.
 - Russian translation: Fess, Aldark, Silent, Cutter and Prowler of arcanecoast.ru.
-- Chinese translation: Merzbau.
+- Chinese translation: Merzbau. Simplified Chinese installation and text fixes by yoshimo0417.
 
 ## 
 
