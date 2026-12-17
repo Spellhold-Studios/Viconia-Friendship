@@ -78,12 +78,15 @@ IF
     Global("I#ViconiaToB_balth","GLOBAL",0)
 THEN
   RESPONSE #100
-    RealSetGlobalTimer("I#ViconiaToBTimer","GLOBAL",120)
+    RealSetGlobalTimer("I#ViconiaBalthTimer","GLOBAL",120)
     SetGlobal("I#ViconiaToB_balth","GLOBAL",1)
 END
 
 IF
-    RealGlobalTimerExpired("I#ViconiaToBTimer","GLOBAL")
+    OR(2)
+      RealGlobalTimerExpired("I#ViconiaBalthTimer","GLOBAL")
+      Global("I#ViconiaBalthTimer","GLOBAL",0) // Event armed before upgrade
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -98,7 +101,10 @@ THEN
 END
 
 IF
-    RealGlobalTimerExpired("I#ViconiaToBTimer","GLOBAL")
+    OR(2)
+      RealGlobalTimerExpired("I#ViconiaBalthTimer","GLOBAL")
+      Global("I#ViconiaBalthTimer","GLOBAL",0) // Event armed before upgrade
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -116,6 +122,7 @@ END
 
 // Talk #4: End of days
 IF
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -126,12 +133,15 @@ IF
     Global("I#ViconiaToB_end","GLOBAL",0)
 THEN
   RESPONSE #100
-    RealSetGlobalTimer("I#ViconiaToBTimer","GLOBAL",50)
+    RealSetGlobalTimer("I#ViconiaEndTimer","GLOBAL",50)
     SetGlobal("I#ViconiaToB_end","GLOBAL",1)
 END
 
 IF
-    RealGlobalTimerExpired("I#ViconiaToBTimer","GLOBAL")
+    OR(2)
+      RealGlobalTimerExpired("I#ViconiaEndTimer","GLOBAL")
+      Global("I#ViconiaEndTimer","GLOBAL",0) // Event armed before upgrade
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID)
@@ -146,7 +156,10 @@ THEN
 END
 
 IF
-    RealGlobalTimerExpired("I#ViconiaToBTimer","GLOBAL")
+    OR(2)
+      RealGlobalTimerExpired("I#ViconiaEndTimer","GLOBAL")
+      Global("I#ViconiaEndTimer","GLOBAL",0) // Event armed before upgrade
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -163,6 +176,7 @@ END
 
 // Saradush scenery talk
 IF
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID)
@@ -179,6 +193,7 @@ END
 
 IF
     RealGlobalTimerExpired("I#ViconiaToB_SaradushTimer","GLOBAL")
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -195,6 +210,7 @@ END
 
 IF
     RealGlobalTimerExpired("I#ViconiaToB_SaradushTimer","GLOBAL")
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -211,6 +227,7 @@ END
 
 // Sendai scenery talk; after her death
 IF
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     !AreaType(DUNGEON)
     See(Player1)
@@ -228,6 +245,7 @@ END
 
 IF
     RealGlobalTimerExpired("I#ViconiaToB_SendaiTimer","GLOBAL")
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
@@ -243,6 +261,7 @@ END
 
 IF
     RealGlobalTimerExpired("I#ViconiaToB_SendaiTimer","GLOBAL")
+    Global("I#ViconiaFriendship","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID) 
