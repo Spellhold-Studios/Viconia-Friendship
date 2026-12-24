@@ -12,7 +12,7 @@ BACKUP ~viconia/backup~
 SUPPORT ~http://www.shsforums.net/forum/555-viconia-friendship/~
 
 // Version
-VERSION ~v4.5~
+VERSION ~v4.6~
 
 // Readme
 README ~viconia/viconiafriendship-readme-%LANGUAGE%.html~ ~viconia/viconiafriendship-readme-english.html~

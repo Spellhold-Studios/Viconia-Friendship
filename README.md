@@ -177,6 +177,17 @@ A: ... no. :laughing:
 
 ## <a name="versions" id="versions"></a>Versions History
 
+##### Version 4.6 (unreleased)
+
+- Viconia's talk about marriage, after Tiana catches Rumar with Priss in the Copper Coronet, can now play.
+- The first friendship talk no longer starts if you turned Viconia down.
+- The later Throne of Bhaal talks, and the Saradush and Sendai ones, now need an active friendship.
+- The Balthazar and final challenge talks have their own timers, so they no longer cut short the wait for earlier talks.
+- Fixed the Simplified Chinese installation and text, thanks to yoshimo0417.
+- Corrected spelling and grammar in the English text, thanks to visionok.
+
+## 
+
 ##### Version 4.5 (December 14, 2019)
 
 - Fixed an issue with *Auto-Package Generator tool*: new version of MacOS (Catalina) prevented the mod to be installed.

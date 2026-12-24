@@ -475,8 +475,7 @@ IF
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     !StateCheck(Myself,CD_STATE_NOTVALID)
-    Global("TalkedToRumar","GLOBAL",1)
-    Global("TalkedToPriss","GLOBAL",1)
+    Global("TianaMove","GLOBAL",3) // Tiana has caught Rumar with Priss
     Global("I#ViconiaMarriageCheck","GLOBAL",0)
 THEN
   RESPONSE #100
