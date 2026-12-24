@@ -140,7 +140,7 @@ A: ... no. :laughing:
 ## <a name="credits" id="credits"></a>Credits and Acknowledgements
 
 #### Author: K'aeloree
-#### Editors and Proofreaders: Arathlan, Choo Choo, Lorph Halys, Marco Necro, Miss Sakaki, Scipio, Solar's Harper, Tameon the Dragoon, VIIIofSwords, vilkacis
+#### Editors and Proofreaders: Arathlan, Choo Choo, Lorph Halys, Marco Necro, Miss Sakaki, Scipio, Solar's Harper, Tameon the Dragoon, VIIIofSwords, vilkacis, visionok
 #### Testers: CrazeeFFan, Old Wolf, Scipio, VIIIofSwords
 
 ## 
@@ -151,7 +151,7 @@ A: ... no. :laughing:
 - AL|EN: Wrote process which automatically provides Windows, Linux and Mac versions in the same archive file.
 - French translation: Ixyon.
 - Russian translation: Fess, Aldark, Silent, Cutter and Prowler of arcanecoast.ru.
-- Chinese translation: Merzbau.
+- Chinese translation: Merzbau. Simplified Chinese installation and text fixes by yoshimo0417.
 
 ## 
 
@@ -176,6 +176,17 @@ A: ... no. :laughing:
 
 
 ## <a name="versions" id="versions"></a>Versions History
+
+##### Version 4.6 (unreleased)
+
+- Viconia's talk about marriage, after Tiana catches Rumar with Priss in the Copper Coronet, can now play.
+- The first friendship talk no longer starts if you turned Viconia down.
+- The later Throne of Bhaal talks, and the Saradush and Sendai ones, now need an active friendship.
+- The Balthazar and final challenge talks have their own timers, so they no longer cut short the wait for earlier talks.
+- Fixed the Simplified Chinese installation and text, thanks to yoshimo0417.
+- Corrected spelling and grammar in the English text, thanks to visionok.
+
+## 
 
 ##### Version 4.5 (December 14, 2019)
 

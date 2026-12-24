@@ -219,6 +219,7 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    Global("I#ViconiaFriendship","GLOBAL",2)
     Global("I#ViconiaFriendshipStart","GLOBAL",1)
 THEN
   RESPONSE #100
@@ -257,6 +258,7 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID) 
     CombatCounter(0)
     !See([ENEMY])
+    Global("I#ViconiaFriendship","GLOBAL",2)
     OR(6)
       Global("I#ViconiaFriendTalks","GLOBAL",1)
       Global("I#ViconiaFriendTalks","GLOBAL",3)
@@ -473,8 +475,7 @@ IF
     See(Player1)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     !StateCheck(Myself,CD_STATE_NOTVALID)
-    Global("TalkedToRumar","GLOBAL",1)
-    Global("TalkedToPriss","GLOBAL",1)
+    Global("TianaMove","GLOBAL",3) // Tiana has caught Rumar with Priss
     Global("I#ViconiaMarriageCheck","GLOBAL",0)
 THEN
   RESPONSE #100
